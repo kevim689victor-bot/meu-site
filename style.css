@@ -1,0 +1,175 @@
+/* reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* fundo geral */
+body {
+    background: linear-gradient(135deg, #000000, #0a0a0a, #111);
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* links */
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* títulos */
+h1 {
+    font-size: 28px;
+    margin: 25px 0;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+h1:hover {
+    transform: scale(1.05);
+}
+
+/* estilos personagens */
+.sukuna {
+    color: crimson;
+    text-shadow: 0 0 10px red, 0 0 25px darkred;
+}
+
+.gojo {
+    color: #c90eea;
+    text-shadow: 0 0 10px #7e0240, 0 0 25px blue;
+}
+
+.mahoraga {
+    color: #00ffe1;
+    text-shadow: 0 0 10px #00ff59, 0 0 25px orange;
+}
+
+/* imagens padrão */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* imagens dos cards */
+.img-card {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+/* container */
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    padding: 20px;
+}
+
+/* card */
+.card {
+    background: #111;
+    border-radius: 15px;
+    padding: 10px;
+    transition: 0.3s;
+    border: 1px solid #222;
+}
+
+/* efeito no card */
+.card:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 0 15px crimson;
+}
+
+/* hover na imagem */
+.img-card:hover {
+    transform: scale(1.05);
+}
+
+/* botão voltar */
+.voltar {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 25px;
+    border: 2px solid crimson;
+    border-radius: 12px;
+    color: white;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+/* animação glow */
+@keyframes glow {
+    0% { box-shadow: 0 0 5px crimson; }
+    50% { box-shadow: 0 0 20px red; }
+    100% { box-shadow: 0 0 5px crimson; }
+}
+
+.voltar {
+    animation: glow 2s infinite;
+}
+
+.voltar:hover {
+    background: crimson;
+    transform: scale(1.1);
+}
+
+/* linha */
+hr {
+    margin: 30px;
+    border: 1px solid #333;
+}
+
+/* página do jogo */
+.game-page {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* imagem principal */
+.banner {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin: 20px 0;
+}
+
+/* info básica */
+.info {
+    background: #111;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+/* descrição */
+.desc {
+    text-align: left;
+    background: #0d0d0d;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* botão principal */
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 20px;
+    background: crimson;
+    color: white;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: darkred;
+    transform: scale(1.05);
+}
